@@ -6,6 +6,5 @@ Welcome to the Spring-Boot wiki!
 
 1. Open your STS and right click on project or package explorer area and select New => Spring Starter Project.
 
-![](http://dineshmadhupblog.files.wordpress.com/2017/01/product-api-spring-boot-1.png)
-
+![](http://www.softarica.com/wp-content/uploads/2016/12/custom-directive-7.png)
 
