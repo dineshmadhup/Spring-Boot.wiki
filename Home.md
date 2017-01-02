@@ -6,4 +6,4 @@ Welcome to the Spring-Boot wiki!
 
 1. Open your STS and right click on project or package explorer area and select New => Spring Starter Project.
 
-![](https://dineshmadhupblog.files.wordpress.com/2016/12/coffee-386878_1280.jpg)
+![coffee](https://dineshmadhupblog.files.wordpress.com/2016/12/coffee-386878_1280.jpg)
