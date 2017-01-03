@@ -1,3 +1,5 @@
+## CRUD Operation on RESTful Web Services created using Spring Boot.
+
 Before you start using make sure you have development environment is ready otherwise refer the following link [Click Here](https://github.com/dineshmadhup/Spring-Boot/wiki/Module-1:-Set-Up-a-Development-Environment). <br>
 For this project, I am using Spring Tool Suite (STS) IDE. You can choose any of your choice of development environment. 
 
@@ -48,7 +50,18 @@ After Delete:
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-10.png)
 
-## Thats it...We have verified the CRUD operation in Spring Boot.
+### Thats it...We have verified the CRUD operation in Spring Boot.
+
+## Lets repeat the same procedure for product.
+
+### 1. Creating Product
+**category Id: Auto**
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-11.png)
+
+**Reading product after creation:**
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-12.png)
 
 
 
