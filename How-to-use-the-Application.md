@@ -81,7 +81,7 @@ After Delete:
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-16.png)
 
-After delete, we read again and can see only one product is available in database.
+**After delete, we read again and can see only one product is available in database.**
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-17.png)
 
