@@ -13,4 +13,32 @@ Right click on your main file and run with Java Application.
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-2.png)
 
+3. You will notice in console window, application has started in port 8080 of Tomcat.
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-3.png)
+
+4. Now in POSTMAN, you access the categories with URL http://localhost:8080/categories which shows empty list because no any product category is created in database.
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-4.png)
+
+### 5. Creating product category:
+
+Using POST method, we create two product categories - Health and Auto.
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-5.png)
+
+### 6. Reading Product category:
+Here we see the categories in JSON format which we created in step#5.
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-5.png)
+
+
+
+
+
+
+
+
+
+
 
