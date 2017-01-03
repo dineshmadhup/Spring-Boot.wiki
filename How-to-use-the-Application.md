@@ -1,4 +1,4 @@
-Before you start using make sure you have development environment is ready otherwise refer the following link Click Here.
+Before you start using make sure you have development environment is ready otherwise refer the following link Click Here. <br>
 For this project, I am using Spring Tool Suite (STS) IDE. You can choose any of your choice of development environment. 
 
 ## Steps:
@@ -32,6 +32,23 @@ Here we see the categories in JSON format which we created in step#5.
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-6.png)
 
+### 7. Updating Product category using PUT method:
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-7.png)
+
+After Update, we can see that Category name has been updated as we did:
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-8.png)
+
+8. Delete operation using DELETE method:
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-9.png)
+
+After Delete:
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-10.png)
+
+## Thats it...We have verified the CRUD operation in Spring Boot.
 
 
 
