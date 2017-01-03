@@ -54,15 +54,38 @@ After Delete:
 
 ## Lets repeat the same procedure for product.
 
-### 1. Creating Product
+### 1. Creating Product:
 **category Id: Auto**
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-11.png)
 
-**Reading product after creation:**
+**Reading product after creation: We can see that product id: toyota has been created on category id: Auto**
 
 ![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-12.png)
 
+### 2. Update Operation using PUT:
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-13.png)
+
+**Reading after Update:**
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-14.png)
+
+3. Delete Operation using DELETE:
+
+**Before we delete, lets read the list of product in database using following URL in POSTMAN.**
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-15.png)
+
+**Now deleting the product with product ID: toyota**
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-16.png)
+
+After delete, we read again and can see only one product is available in database.
+
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-17.png)
+
+Hurray....
 
 
 
