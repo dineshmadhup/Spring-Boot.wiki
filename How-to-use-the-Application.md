@@ -30,8 +30,7 @@ Using POST method, we create two product categories - Health and Auto.
 ### 6. Reading Product category:
 Here we see the categories in JSON format which we created in step#5.
 
-![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-5.png)
-
+![](http://mybook.scholarsu.com/wp-content/uploads/2017/01/Spring-Boot-Product-API-6.png)
 
 
 
